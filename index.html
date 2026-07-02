@@ -1,20 +1,70 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Albert Namasaka Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     
-    <header class="hero">
-        <h1>Albert Wekesa</h1>
-        <p>Full-Stack Developer | Web & Mobile Application Developer</p>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <a href="#home">Albert Namasaka</a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button id="themeBtn" class="theme-toggle" type="button">🌙 Dark Mode</button>
+        </div>
     </header>
 
+    
+    <main>
+
+
+    <section id="home">
+        <h1>Hi, I'm Albert Namasaka</h1>
+        <p>Full-Stack Developer | Android Developer | Software Engineer</p>
+        <p>
+            Passionate about building innovative web and mobile applications
+            that solve real-world problems.
+        </p>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is Albert Namasaka. I am a student at the Masinde muliro  University
+            of Science and Technology (MUST) pursuing a diploma  in Information
+            Technology. I have a strong passion for software development,
+            web technologies, and mobile application development.
+
+            I enjoy building systems such as banking applications, hostel
+            management systems, Chama applications, and athlete management
+            platforms like TrackMaster.
+
+            My hobbies include  sprinting ,coding, learning new technologies, researching
+            emerging trends in technology, and solving real-world problems
+            through software development.
+
+            I currently reside in Eldoret and I am single. My goal is to become
+            a highly skilled full-stack developer and software engineer.
+        </p>
+    </section>
+
+    
     <section id="skills">
         <h2>My Skills</h2>
 
@@ -46,7 +96,8 @@
         </div>
     </section>
 
-    <!-- PROJECTS SECTION -->
+
+
     <section id="projects">
         <h2>My Projects</h2>
 
@@ -54,61 +105,129 @@
 
             <div class="card">
                 <h3>TrackMaster</h3>
-                <p>A website for training short, middle, and long-distance runners, including athlete management and training schedules.</p>
+                <p>
+                    A website for training short, middle, and long-distance
+                    runners including athlete management and training schedules.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Banking Website</h3>
-                <p>A modern banking website with account management and user-friendly interfaces.</p>
+                <p>
+                    A modern banking website with account management and
+                    user-friendly interfaces.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Student Management System</h3>
-                <p>An Android application for storing student marks and managing teacher and student profiles.</p>
+                <p>
+                    An Android application for storing student marks and
+                    managing teacher and student profiles.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Agriculture Management System</h3>
-                <p>A software solution for managing agricultural activities, users, and administration.</p>
+                <p>
+                    A software solution for managing agricultural activities,
+                    users, and administration.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Bus Seat Booking System</h3>
-                <p>A Java-based application that allows users to reserve and manage bus seats.</p>
+                <p>
+                    A Java-based application that allows users to reserve
+                    and manage bus seats.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Hostel Management System</h3>
-                <p>A hostel management application that enables students to apply for rooms, view availability, and manage allocations and payments.</p>
+                <p>
+                    A hostel management application that enables students to
+                    apply for rooms, view room availability, and manage hostel
+                    allocations and payments.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Chama Management Application</h3>
-                <p>A savings group system for managing contributions, loans, and financial reports.</p>
+                <p>
+                    A savings group management system that allows members
+                    to register, make contributions, track savings,
+                    manage loans, and generate financial reports.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Portfolio Website</h3>
-                <p>A personal portfolio website showcasing skills, projects, and contact information.</p>
+                <p>
+                    A personal portfolio website showcasing my skills,
+                    projects, and contact information.
+                </p>
             </div>
 
             <div class="card">
                 <h3>E-Commerce Shopping Cart</h3>
-                <p>An online shopping cart application built using modern JavaScript concepts and APIs.</p>
+                <p>
+                    An online shopping cart application built using modern
+                    JavaScript concepts and APIs.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Product Management System</h3>
-                <p>A full-stack application for creating, updating, and managing products using modern frameworks.</p>
+                <p>
+                    A full-stack application for creating, updating,
+                    and managing products using modern frameworks.
+                </p>
             </div>
 
             <div class="card">
                 <h3>Blog Platform</h3>
-                <p>A full-stack blogging platform with authentication, user management, and CRUD functionality.</p>
+                <p>
+                    A full-stack blogging platform with authentication,
+                    user management, and CRUD functionality.
+                </p>
             </div>
 
         </div>
     </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p><strong>Name:</strong> Albert Namasaka</p>
+        <p><strong>Phone:</strong> +254 0769262481</p>
+        <p><strong>Email:</strong> albertnamasaka73@gmail.com</p>
+        <p><strong>Location:</strong> Nairobi Kenya</p>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p id="success"></p>
+    </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 Albert Namasaka. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
+```
